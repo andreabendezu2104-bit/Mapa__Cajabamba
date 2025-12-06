@@ -42,10 +42,65 @@
             padding: 0;
             margin: 0;
         }
+        .ol-popup {
+
+	        max-width: 300px !important;
+
+	        max-height: 200px !important;
+
+	        overflow-y: auto !important;
+
+	        font-size: 13px;
+
+	        padding: 10px;
+
+	    }		
+  
+        </style>
+         <style>
+        #popup-content table {
+        width: 100%;
+        border-collapse: collapse;
+        }
+
+        #popup-content table td {
+        padding: 4px 8px;
+        border-bottom: 1px solid #dddddd;
+        vertical-align: top;
+        font-size: 13px;
+        }
+
+        #popup-content table td:first-child {
+        font-weight: bold;
+        color: #555;
+        width: 40%;
+        }
+        #logo-container {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        z-index: 9999;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 6px 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        #logo {
+        height: 50px;
+        width: auto;
+        }
         </style>
         <title>Mapa del Distrito de Cajabamba</title>
     </head>
     <body>
+        <!-- LOGO INSTITUCIONAL UPN -->
+        <div id="logo-container">
+        <a href="https://www.upn.edu.pe" target="_blank">
+        <img src="https://www.upn.edu.pe/sites/default/files/logo-upn-nuevo.svg" alt="Logo UPN" id="logo">
+        </a>
+        </div>
+
         <div id="map">
             <div id="popup" class="ol-popup">
                 <a href="#" id="popup-closer" class="ol-popup-closer"></a>
@@ -64,3 +119,4 @@
         <script src="./resources/qgis2web.js"></script>        
     </body>
 </html>
+
